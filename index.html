@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Main Dream (TMD) is a student development movement building a generation of Nigerian students who go beyond the degree — with clarity, skill and intention. Discover. Build. Become.">
+<title>TMD — The Main Dream</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Cpath fill='%2300FFEF' d='M8 54 L8 10 L20 10 L32 32 L44 10 L56 10 L56 54 L44 54 L44 27 L32 47 L20 27 L20 54 Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══════════ TOP NAV ══════════ -->
+<header class="nav">
+  <a class="nav-logo" href="#" aria-label="The Main Dream — home">
+    <!-- TMD lockup, reversed for dark bar. M = neon cyan per brand palette -->
+    <svg viewBox="0 0 340 64" role="img" aria-label="TMD — The Main Dream">
+      <text x="0" y="47" font-family="'Archivo Black',sans-serif" font-size="46" fill="#FFFFFF">T</text>
+      <path fill="#00FFEF" d="M48 56 L48 6 L62 6 L77 30.5 L92 6 L106 6 L106 56 L91 56 L91 27 L77 48.5 L63 27 L63 56 Z"/>
+      <path fill="#0A0A0A" d="M77 44 L66 30 L73 30 L73 16 L81 16 L81 30 L88 30 Z"/>
+      <text x="114" y="47" font-family="'Archivo Black',sans-serif" font-size="46" fill="#FFFFFF">D</text>
+      <rect x="168" y="8" width="2.5" height="48" fill="#FFFFFF"/>
+      <text x="184" y="19" font-family="'Archivo Black',sans-serif" font-size="13.5" fill="#FFFFFF">THE</text>
+      <text x="184" y="38" font-family="'Archivo Black',sans-serif" font-size="13.5" fill="#FFFFFF">MAIN</text>
+      <text x="184" y="57" font-family="'Archivo Black',sans-serif" font-size="13.5" fill="#FFFFFF">DREAM</text>
+    </svg>
+  </a>
+
+  <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="#inspire">DISCOVER</a>
+    <a href="#join">BUILD</a>
+    <a href="#manifesto">BECOME</a>
+    <button class="icon-btn" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="Account">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main>
+<!-- ══════════ GIANT WORDMARK + HERO ══════════ -->
+<section class="hero" aria-label="The Main Dream">
+  <h1 class="hero-word">
+    <svg viewBox="0 18 1200 214" role="img" aria-label="DREAM" preserveAspectRatio="xMidYMax meet">
+      <text x="600" y="228" text-anchor="middle" textLength="1188" lengthAdjust="spacingAndGlyphs"
+            font-family="'Anton',sans-serif" font-size="282" fill="#0A0A0A" letter-spacing="-4">DREAM</text>
+    </svg>
+  </h1>
+
+  <div class="hero-media">
+    <svg class="torn torn-top" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <filter id="roughEdge" x="-5%" y="-120%" width="110%" height="340%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.011 0.13" numOctaves="4" seed="11" result="noise"/>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="24" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+      <rect x="-60" y="-46" width="1560" height="100" fill="#F5F0E8" filter="url(#roughEdge)"/>
+    </svg>
+
+    <img class="hero-img"
+         src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=2000&auto=format&fit=crop"
+         alt="Graduates in caps and gowns throwing their caps into the air at a Nigerian university ceremony">
+    <div class="hero-duotone" aria-hidden="true"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+
+    <div class="hero-copy">
+      <p class="kicker kicker-light"><span class="kicker-dash"></span>FEATURE TOPIC</p>
+      <h2>THE MAIN DREAM<br>IN 2026</h2>
+      <a class="btn btn-dark" href="#manifesto">READ THE TMD MANIFESTO</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ HAVE YOUR SAY + BUBBLE ══════════ -->
+<section class="say" aria-label="Have your say">
+  <div class="say-inner">
+    <div class="say-copy">
+      <h2>Have your say</h2>
+      <a class="btn btn-green" href="#join">JOIN THE DISCUSSION</a>
+    </div>
+    <div class="bubble" role="note">
+      <p>WHAT EFFECT WILL INTENTION HAVE ON YOUR FUTURE IN 2026?</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ JOIN THE MOVEMENT ══════════ -->
+<section class="join" id="join">
+  <div class="join-img-wrap">
+    <img class="join-img"
+         src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1400&auto=format&fit=crop"
+         alt="The Main Dream workshop with students gathered for a session on intentional living">
+  </div>
+  <div class="join-copy">
+    <h2>How can you join TMD in building a generation of intentional Nigerian students in 2026?</h2>
+    <a class="btn btn-green" href="#newsletter">GET INVOLVED</a>
+  </div>
+</section>
+
+<!-- ══════════ BE INSPIRED / RESOURCES ══════════ -->
+<section class="inspire" id="inspire">
+  <div class="inspire-copy">
+    <h2>Be inspired for what&rsquo;s next with our range of information resources</h2>
+    <a class="btn btn-green" href="#newsletter">VIEW MORE INSPIRATION</a>
+  </div>
+
+  <div class="collage" aria-hidden="false">
+    <!-- Card 1 — podcast preview -->
+    <article class="card card-1">
+      <img class="card-img" src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=800&auto=format&fit=crop" alt="Students at a Main Dream live session">
+      <div class="card-body">
+        <p class="card-kicker">PODCAST</p>
+        <p class="card-text">TMD co-founder and movement steward shares why clarity beats certificates every time.</p>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>31</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>6</span>
+          <span class="card-save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 — episode artwork -->
+    <article class="card card-2">
+      <img class="card-img card-img-cyan" src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop" alt="The Main Dream collective in session">
+      <div class="card-overlay">
+        <p class="card-kicker card-kicker-cyan">THE TMD PODCAST</p>
+        <p class="card-title">GOING AGAINST THE TIDE</p>
+        <span class="pill">LISTEN TO PODCAST</span>
+      </div>
+      <div class="card-meta card-meta-float">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>18</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>3</span>
+      </div>
+    </article>
+
+    <!-- Card 3 — event -->
+    <article class="card card-3">
+      <img class="card-img" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=800&auto=format&fit=crop" alt="University campus where the Generation 2026 gathering will hold">
+      <div class="card-body">
+        <p class="card-kicker">EVENT</p>
+        <p class="card-text">Meet the lineup at Generation 2026 — the first national gathering of the movement.</p>
+        <div class="card-meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>52</span>
+          <span class="card-save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════ MANIFESTO ══════════ -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto-inner">
+    <h2>YOUR <span class="scribble">FUTURE&nbsp;IS</span> WHAT<br>
+    WE MAKE IT. SO WHAT<br>
+    SHOULD WE MAKE OF IT?</h2>
+    <p>2026 is the second year of The Main Dream, which means it&rsquo;s time to deepen the movement. The Main Dream is an opportunity for every Nigerian student to co-design the generation they want to belong to: next steps, next skills, next ambitions. Discover. Build. Become.</p>
+  </div>
+</section>
+</main>
+
+<!-- ══════════ FOOTER / NEWSLETTER ══════════ -->
+<footer class="footer" id="newsletter">
+  <svg class="torn torn-foot" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="-60" y="-46" width="1560" height="100" fill="#F5F0E8" filter="url(#roughEdge)"/>
+  </svg>
+
+  <div class="foot-inner">
+    <p class="foot-label">STAY UPDATED WITH WHAT&rsquo;S BECOMING</p>
+    <form class="newsletter" id="newsletterForm" novalidate>
+      <label class="sr-only" for="nlName">Your name</label>
+      <input type="text" id="nlName" name="name" placeholder="YOUR NAME" autocomplete="name" required>
+      <label class="sr-only" for="nlEmail">Email address</label>
+      <input type="email" id="nlEmail" name="email" placeholder="EMAIL ADDRESS" autocomplete="email" required>
+      <button type="submit" class="btn btn-green" id="nlSubmit">SUBSCRIBE TO OUR NEWS</button>
+    </form>
+    <p class="newsletter-note" id="newsletterNote" role="status" aria-live="polite"></p>
+
+    <div class="foot-row">
+      <svg class="foot-word" viewBox="0 0 1600 218" role="img" aria-label="THEMAINDREAM" preserveAspectRatio="xMinYMax meet">
+        <text x="0" y="182" textLength="1592" lengthAdjust="spacingAndGlyphs"
+              font-family="'Anton',sans-serif" font-size="232" fill="#F5F0E8" letter-spacing="-3">THEMAINDREAM</text>
+      </svg>
+      <div class="foot-side">
+        <p>TMD (The Main Dream) is a student-led movement building a generation of Nigerian students who go beyond the degree &mdash; with clarity, community, skill and intention. Discover. <span class="cyan">Build.</span> <span class="green">Become.</span></p>
+        <nav class="foot-links" aria-label="Footer">
+          <a href="#">ABOUT</a>
+          <a href="#">PRIVACY POLICY</a><br>
+          <a href="#">CONTACT</a>
+          <span>&copy; THE MAIN DREAM 2026</span>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
